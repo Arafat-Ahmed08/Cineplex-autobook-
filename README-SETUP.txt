@@ -1,19 +1,18 @@
 CINEPLEX AUTOBOOK — Telegram connection test
 
 Upload the .github folder from this package to the ROOT of your GitHub repository.
-Final path: .github/workflows/telegram-test.yml
 
-Add these two repository Actions secrets:
-1. TELEGRAM_BOT_TOKEN = token from BotFather
-2. TELEGRAM_CHAT_ID = your numeric Telegram chat/user ID
+Final path:
+.github/workflows/telegram-test.yml
 
-GitHub path:
-Repository → Settings → Secrets and variables → Actions → New repository secret
+The repository must already contain these Actions secrets:
+- TELEGRAM_BOT_TOKEN
+- TELEGRAM_CHAT_ID
 
-Never paste the BotFather token into chat, source files, README, or public commits.
+Then open the repository's Actions tab, choose "Telegram notification test",
+and select "Run workflow".
 
-After adding both secrets:
-Repository → Actions → Telegram notification test → Run workflow
-
-This workflow is manual-only. It sends one test message when you run it.
+This is a manual-only test. It sends one Telegram test message when run.
 It does NOT monitor Star Cineplex, book tickets, reserve seats, or make payments.
+
+Never put your BotFather token in public files, commits, or chat messages.
