@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>CINEPLEX AUTOBOOK</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#151f31;--muted:#9eabc0;--line:#2b3850;--accent:#7c9cff}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#101b30,#080d16);color:#f4f7ff;font:16px system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+main{max-width:620px;margin:auto;padding:24px 16px 40px}.brand{letter-spacing:.16em;font-size:12px;color:#aebde0;font-weight:700}
+h1{font-size:28px;margin:8px 0 4px}.sub{color:var(--muted);margin:0 0 22px}
+.card{background:rgba(21,31,49,.96);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0}
+.poster{height:112px;border-radius:12px;background:linear-gradient(120deg,#283a62,#111a2c);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;letter-spacing:.04em;margin-bottom:16px;text-align:center;padding:12px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}.key{color:var(--muted)}.value{text-align:right;font-weight:650}
+.status{display:inline-block;padding:7px 11px;border-radius:99px;background:#463718;color:#ffdc83;font-size:12px;font-weight:700}
+p{line-height:1.5}.note{font-size:13px;color:var(--muted)}
+button{width:100%;padding:14px 16px;border:0;border-radius:12px;background:var(--accent);color:#071126;font-weight:800;font-size:15px;margin-top:10px}
+button.secondary{background:#273650;color:#eef3ff}
+a{color:#b8caff}.footer{font-size:12px;color:var(--muted);text-align:center;margin-top:22px}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">PERSONAL BOOKING ASSISTANT</div>
+  <h1>CINEPLEX AUTOBOOK</h1>
+  <p class="sub">Your selected movie booking dashboard</p>
+  <section class="card">
+    <div class="poster">AVENGERS: DOOMSDAY</div>
+    <span class="status">PREFERENCES SAVED · MONITORING NOT CONNECTED</span>
+    <div class="row"><span class="key">Branch</span><span class="value">Bashundhara City</span></div>
+    <div class="row"><span class="key">Preferred date</span><span class="value">18 December 2026</span></div>
+    <div class="row"><span class="key">Tickets</span><span class="value">3</span></div>
+    <div class="row"><span class="key">Seat preference</span><span class="value">Middle rows</span></div>
+    <div class="row"><span class="key">Automation</span><span class="value">Assist mode</span></div>
+  </section>
+  <section class="card">
+    <h2 style="font-size:18px;margin:0 0 8px">Next step</h2>
+    <p class="note">This prototype stores your chosen preferences in the app interface. It does not yet check ticket releases, select seats, reserve tickets, or generate a payment QR.</p>
+    <button onclick="window.open('https://ticket.cineplexbd.com/home','_blank','noopener')">Open official ticket portal</button>
+    <button class="secondary" onclick="alert('No official booking integration is connected yet. Check the official portal for availability.')">Check integration status</button>
+  </section>
+  <p class="footer">Payment and final booking confirmation always remain under your control.</p>
+</main>
+</body>
+</html>
